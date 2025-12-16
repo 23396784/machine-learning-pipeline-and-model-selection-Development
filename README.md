@@ -1,7 +1,6 @@
-# machine-learning-pipeline-and-model-selection-Development
+# Machine-Learning-Pipeline-and-Model-Selection-Development
 A professional overview of machine learning pipeline design, preprocessing strategies, model selection, and evaluation metrics, with a focus on structured data and XGBoost.
 
-Machine Learning Pipeline & Model Selection
 Overview
 
 This project presents a professional, end-to-end analysis of the machine learning pipeline, covering data preprocessing, model selection, and performance evaluation. The work emphasizes best practices used in real-world machine learning systems, bridging theoretical foundations with practical decision-making.
